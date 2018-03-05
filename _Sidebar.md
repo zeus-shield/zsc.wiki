@@ -1,0 +1,9 @@
+## General Resourses
+
+* [ZSC official website](https://zsc.io/English.html)
+* [ZSC white paper]
+
+## Related Channel 
+
+* [Twitter](https://twitter.com/zeusshield?lang=en)
+* [Facebook](https://www.facebook.com/shield.zeus)
