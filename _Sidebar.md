@@ -1,7 +1,7 @@
 ## General Resourses
 
 * [ZSC official website](https://zsc.io/English.html)
-* [ZSC white paper]
+* [ZSC white paper](https://zsc.io/files/ZSC_Whitepaper_en.pdf)
 
 ## Related Channel 
 
