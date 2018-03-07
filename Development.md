@@ -1,4 +1,4 @@
-* ## 2018.03.07: successfully created two provider nodes through the ZSC system in the testing environment.
+* ## 2018.03.07: successfully created two provider nodes through the current ZSC system in the testing environment.
 
 ```bash
 var myDatabase = ContractTestDatabase(compiledDatabase, "./zsc/db/Database/db_database.sol:DBDatabase", "factory_pro_db");
