@@ -11,7 +11,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [Why is insurance market](https://github.com/zeus-shield/zsc/wiki/Why-is-insurance-markets)
 * [Industrial weakness](https://github.com/zeus-shield/zsc/wiki/Multiple-layes-of-agents)
    * [Multiple layers of agents](https://github.com/zeus-shield/zsc/wiki/Multiple-layes-of-agents)
-   * [Malicious fraud]()
+   * [Malicious fraud](https://github.com/zeus-shield/zsc/wiki/Malicious-fraud)
    * [Serious lack of diversity in insurance products]()
    * [Moral hazards]()
    * [Regional restrictions]()
