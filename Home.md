@@ -12,7 +12,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [Industrial weakness](https://github.com/zeus-shield/zsc/wiki/Multiple-layes-of-agents)
    * [Multiple layers of agents](https://github.com/zeus-shield/zsc/wiki/Multiple-layes-of-agents)
    * [Malicious fraud](https://github.com/zeus-shield/zsc/wiki/Malicious-fraud)
-   * [Serious lack of diversity in insurance products]()
+   * [Serious lack of diversity in insurance products](https://github.com/zeus-shield/zsc/wiki/Serious-lack-of-diversity-in-insurance-products)
    * [Moral hazards]()
    * [Regional restrictions]()
 * [Solution](https://github.com/zeus-shield/zsc/wiki/Solution)
