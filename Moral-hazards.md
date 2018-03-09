@@ -1,0 +1,1 @@
+Moral hazards have always been a big headache to insurers. For instance, a car owner may drive less carefully after taking out vehicle insurance, therefore the insurer has to pay out more in indemnities and the car owner suffers losses too—this is a scenario where no entity benefits from insurance service.
