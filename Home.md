@@ -14,7 +14,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [Malicious fraud](https://github.com/zeus-shield/zsc/wiki/Malicious-fraud)
    * [Serious lack of diversity in insurance products](https://github.com/zeus-shield/zsc/wiki/Serious-lack-of-diversity-in-insurance-products)
    * [Moral hazards](https://github.com/zeus-shield/zsc/wiki/Moral-hazards)
-   * [Regional restrictions]()
+   * [Regional restrictions](https://github.com/zeus-shield/zsc/wiki/Regional-restrictions)
 * [Solution](https://github.com/zeus-shield/zsc/wiki/Solution)
    * [Project idea](https://github.com/zeus-shield/zsc/wiki/Solution)
    * [System Architecture](https://github.com/zeus-shield/zsc/wiki/System-Architecture)
