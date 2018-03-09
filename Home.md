@@ -8,6 +8,8 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [**Development Log**](https://github.com/zeus-shield/zsc/wiki/Development)
 
 * [Aims](https://github.com/zeus-shield/zsc/wiki/Aim)
+* [Why is insurance market](https://github.com/zeus-shield/zsc/wiki/Why-is-insurance-markets)
+* [Industrial weakness]()
 * [Solution](https://github.com/zeus-shield/zsc/wiki/Solution)
    * [Project idea](https://github.com/zeus-shield/zsc/wiki/Solution)
    * [System Architecture](https://github.com/zeus-shield/zsc/wiki/System-Architecture)
