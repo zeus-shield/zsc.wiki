@@ -1,0 +1,1 @@
+The traditional insurance industry relies too much on agents, and thus creating a problem of increasing intermediary costs and undermining customer interests. By integrating with the blockchain technology, such problem can not only reduce intermediary steps, but also minimize the premiums as well as enhancing the user experience.
