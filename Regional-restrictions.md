@@ -1,0 +1,1 @@
+In view of the differences between the insurance industry supervisory systems of different countries, the freedom to procure insurance products across national borders is significantly restricted.
