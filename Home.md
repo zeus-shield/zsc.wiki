@@ -21,27 +21,76 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [Development](https://github.com/zeus-shield/zsc/wiki/Development-Route)
 * [Team](https://github.com/zeus-shield/zsc/wiki/Team)
 
-# Web3.js API Reference
+# ZSC API Reference
 
 ***
 
-* Web3
+* ZSC
   * version
      * api
      * node
 
 ## Usage
 
-### web3
-```web.version.api```
+------------
 
-Should be called to set provider.
+### addProviderFactory
+```function addProviderFactory(address _adr) public only_owner```
+
+Add the database factory of managing the provider nodes.
 
 ### Parameters
-none
+```address _adr : The address of the database factory```
 
 ### Returns
 ```undefined```
+
+### Example 
+
+------------
+
+### getProviderFactory
+```function getProviderFactory() public only_owner```
+
+Get the database factory of managing the provider nodes
+
+### Parameters
+```None```
+
+### Returns
+```The address of the provider database factory```
+
+### Example 
+
+------------
+
+### createProviderNode
+```function createProviderNode(bytes32 _node) public only_delegate returns (address)```
+
+Creat a provider node
+
+### Parameters
+```bytes32 _node : The name of the added provider```
+
+### Returns
+```The address of created provider node```
+
+### Example 
+
+------------
+
+### setProviderParameter
+```function setProviderParameter(bytes32 _node, bytes32 _parameter, bytes32 _value) public only_delegate returns (bool)```
+
+Set the value to a paramter of a provider node
+
+### Parameters
+```bytes32 _node : The name of the existing provider```
+```bytes32 _parameter : The name of the existing parameter```
+```bytes32 _value : The parameter value```
+
+### Returns
+```Boolean value```
 
 ### Example 
 
