@@ -20,3 +20,29 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [System Architecture](https://github.com/zeus-shield/zsc/wiki/System-Architecture)
 * [Development](https://github.com/zeus-shield/zsc/wiki/Development-Route)
 * [Team](https://github.com/zeus-shield/zsc/wiki/Team)
+
+# Web3.js API Reference
+
+***
+
+* Web3
+  * version
+     * api
+     * node
+
+## Usage
+
+### web3
+```web.version.api```
+
+Should be called to set provider.
+
+### Parameters
+none
+
+### Returns
+```undefined```
+
+### Example 
+
+***
