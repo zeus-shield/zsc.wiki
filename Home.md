@@ -86,7 +86,9 @@ Set the value to a paramter of a provider node
 
 ### Parameters
 ```bytes32 _node : The name of the existing provider```
+
 ```bytes32 _parameter : The name of the existing parameter```
+
 ```bytes32 _value : The parameter value```
 
 ### Returns
