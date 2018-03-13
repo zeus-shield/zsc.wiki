@@ -27,7 +27,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [Uncle blocks](https://github.com/zeus-shield/zsc/wiki/Why-Ethereum)
    * [Proof-of-stake](https://github.com/zeus-shield/zsc/wiki/Why-Ethereum)
 * [ZSC system]()
-   * Zeus Shield Coin 
+   * Zeus Shield Coin(https://github.com/zeus-shield/zsc/wiki/Zeus-Shield-Coin) 
    * Database management subsystem 
    * Module management subsystem 
    * Zeusshield client 
