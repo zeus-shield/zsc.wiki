@@ -1,0 +1,1 @@
+According to the above-mentioned weaknesses and development bottlenecks of the insurance industry, and relying on the advantages of blockchain technology, we have designed a smart insurance management system based on the Ethereum platform called Zeusshield System.
