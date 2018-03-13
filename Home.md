@@ -36,7 +36,6 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 ## Usage
 
-------------
 
 ### addProviderFactory
 ```function addProviderFactory(address _adr) public only_owner```
@@ -57,7 +56,8 @@ var Web3 = require('web3');
 var web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
 ```
 
-------------
+***
+
 
 ### getProviderFactory
 ```function getProviderFactory() public only_owner```
