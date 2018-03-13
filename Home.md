@@ -36,7 +36,6 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 ## Usage
 
-
 ### addProviderFactory
 ```function addProviderFactory(address _adr) public only_owner```
 
@@ -49,13 +48,13 @@ Add the database factory of managing the provider nodes.
 ```undefined```
 
 ### Example 
+
 ```js
 var Web3 = require('web3');
 //create an instance of web3 using the HTTP provider.
 //NOTE in mist web3 is already available, so check first if it's available before instantiating
 var web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
 ```
-
 ***
 
 
