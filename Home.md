@@ -97,6 +97,24 @@ Creat a provider node
 
 ------------
 
+### addProvideParameter 
+```function addProvideParameter(bytes32 _node, bytes32 _parameter)public only_delegate returns (bool)```
+
+Add the value to a paramter of a provider node
+
+### Parameters
+```bytes32 _node : The name of the existing provider```
+
+```bytes32 _parameter : The name of the existing parameter```
+
+### Return
+
+```undefined```
+
+### Example
+
+***
+
 ### setProviderParameter
 ```function setProviderParameter(bytes32 _node, bytes32 _parameter, bytes32 _value) public only_delegate returns (bool)```
 
@@ -115,5 +133,25 @@ Set the value to a paramter of a provider node
 ### Example 
 
 ------------
+
+
+### getProviderParameter
+```function getProviderParameter(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string)```
+
+Get the value to a paramter of a provider node
+
+### Parameters
+```bytes32 _node : The name of the existing provider```
+
+```bytes32 _parameter : The name of the existing parameter```
+
+
+### Returns
+```undefined```
+
+### Example 
+
+***
+
 ### To be continued ...
 ***
