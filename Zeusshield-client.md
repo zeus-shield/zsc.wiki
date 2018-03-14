@@ -1,0 +1,1 @@
+The Zeusshield client is an application for exchange and communication between the system and its users. We will develop a webpage and smartphone-based client for our users. Meanwhile, we will also provide an open application programming interface (API) for the convenience of third-party developers.
