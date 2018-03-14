@@ -30,7 +30,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [Zeus Shield Coin](https://github.com/zeus-shield/zsc/wiki/Zeus-Shield-Coin) 
    * [Database management subsystem](https://github.com/zeus-shield/zsc/wiki/Database-management-subsystem)
    * [Module management subsystem](https://github.com/zeus-shield/zsc/wiki/Module-management-subsystem)
-   * [Zeusshield client]( 
+   * [Zeusshield client](https://github.com/zeus-shield/zsc/wiki/Zeusshield-client) 
 * [Development](https://github.com/zeus-shield/zsc/wiki/Development-Route)
 * [Team](https://github.com/zeus-shield/zsc/wiki/Team)
 
