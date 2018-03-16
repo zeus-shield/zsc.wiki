@@ -160,7 +160,7 @@ Get the value to a paramter of a provider node
 
 Get the number of paramters of a node
 
-### Parameter
+### Parameters
 ```bytes32 _node : The name of the existing node```
 
 ```bytes32 _parameter : The name of the existing parameter```
