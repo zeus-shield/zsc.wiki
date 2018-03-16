@@ -170,12 +170,6 @@ Get the number of paramters of a node
 
 ### Example 
 
-```js
-var num = numNodeParameters("test");
-        if (num > 0) {
-            var para = getNodeParameterNameByIndex("test", 0);
-        }
-```
 
 ### getProviderParameterNameByIndex
 
@@ -189,7 +183,12 @@ var num = numNodeParameters("test");
 
 ### Example 
 
-
+```js
+var num = numNodeParameters("test");
+        if (num > 0) {
+            var para = getNodeParameterNameByIndex("test", 0);
+        }
+```
 ***
 
 ### To be continued ...
