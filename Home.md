@@ -154,5 +154,23 @@ Get the value to a paramter of a provider node
 
 ***
 
+###numNodeParameters
+```numNodeParameters(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string)```
+
+Get the number of paramters of a node
+
+### Parameter
+```bytes32 _node : The name of the existing node```
+
+```bytes32 _parameter : The name of the existing parameter```
+
+### Returns
+```undefined```
+
+### Example 
+
+***
+
+
 ### To be continued ...
 ***
