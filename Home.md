@@ -170,8 +170,27 @@ Get the number of paramters of a node
 
 ### Example 
 
-***
+```js
+var num = numNodeParameters("test");
+        if (num > 0) {
+            var para = getNodeParameterNameByIndex("test", 0);
+        }
+```
 
+### getProviderParameterNameByIndex
+
+```getProviderParameterNameByIndex(bytes32 _node, uint _index) public only_delegate constant returns (bytes32)```
+
+### Parameters
+```bytes32 _node : The name of the existing node```
+
+### Returns
+```undefined```
+
+### Example 
+
+
+***
 
 ### To be continued ...
 ***
