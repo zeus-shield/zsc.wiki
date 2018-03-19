@@ -36,62 +36,83 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [Development](https://github.com/zeus-shield/zsc/wiki/Development-Route)
 * [Team](https://github.com/zeus-shield/zsc/wiki/Team)
 
-# ZSC API Reference
+
+## ZSC API Reference
+
+* [zsc](#zsc)
+  * [version](#web3versionapi)
+  * [api](#zscapi)
+     * [addFactory](#zscapiaddFactory)
+
+### Usage
+
+#### zsc
+TBD
+
+##### Example
+
+```js
+```
 
 ***
+#### zsc.api.addFactory
 
-* ZSC
-  * version
-     * [ControlApis](#ControlApis)
-     * [addFactory](###addFactory)
-     * [doesElementExist](###doesElementExist)
-     * [createElement](###createElement)
-     * [addElementParameter](###addElementParameter)
-     * [setElementParameter](###setElementParameter)
-     * [getElementParameter](###getElementParameter)
-     * [numElementParameters](###numElementParameters)
-     * [getElementParameterNameByIndex](###getElementParameterNameByIndex)
+```js
+function addFactory(uint _type, address _adr) public only_owner 
+```
+
+Add the database factory of managing the provider nodes
+
+##### Parameters
+
+```js
+address _adr：The address of the database factory
+```
+
+##### Returns
+
+```js
+Undefined
+```
+
+##### Example
+
+
+# ZSC API Reference
+
+* [ZSC](#ZSC)
+  * [APIs](#ZSCAPIs)
+     * [addFactory](#ZSCAPIsAaddFactory)
+     * [doesElementExist](#doesElementExist)
+     * [createElement](#createElement)
+     * [addElementParameter](#addElementParameter)
+     * [setElementParameter](#setElementParameter)
+     * [getElementParameter](#getElementParameter)
+     * [numElementParameters](#numElementParameters)
+     * [getElementParameterNameByIndex](#getElementParameterNameByIndex)
 
 ## Usage
 
-### ControlApis
-
-```function ControlApis(bytes32 _name) public ControlBase(_name)```
-
-Constructor
-
-**Parameters**
-
-```bytes32 _name：The name of the controller```
-
-**Returns**
-
-```undefined```
-
-**Example**
-
-***
-
-### addFactory
+### ZSC.APIs.addFactory
 
 ```function addFactory(uint _type, address _adr) public only_owner ```
 
 Add the database factory of managing the provider nodes
 
 
-**Parameters**
+#### Parameters
 
 ```address _adr：The address of the database factory```
 
-**Returns**
+#### Returns
 
 ```Undefined```
 
-**Example**
+#### Example
 
 ------------
 
-### doesElementExist
+### ZSC.APIs.doesElementExist
 
 ```function doesElementExist(uint _factroyType, bytes32 _node) public only_delegate constant returns (bool)```
 
