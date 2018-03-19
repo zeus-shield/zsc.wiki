@@ -104,7 +104,7 @@ Check the element wheather or not existing
 
 **Returns**
 
-```The type of the factory for checking the element```
+```bool ```
 
 **Example**
 
@@ -126,11 +126,7 @@ Creat a user element
 
 **Returns**
 
-```The type of the factory for creating the element```
-
-```The name of the user```
-
-```The name of the element belonging to the user```
+```address```
 
 **Example**
 
@@ -152,11 +148,7 @@ add a paramter to an element
 
 **Returns**
 
-```The type of the factory for adding the element```
-
-```The name of the existing parameter```
-
-```The name of the added parameter```
+```bool```
 
 **Example**
 
@@ -180,11 +172,7 @@ Set the value to a paramter of an element
 
 **Returns**
 
-```The type of the factory for setting the element```
-
-```The name of the element```
-
-```The name of the existing parameter```
+```bool```
 
 **Example**
 
@@ -204,9 +192,8 @@ Get the value to a paramter of a node
 
 **Returns**
 
-```The name of the element```
+```string```
 
-```The name of the existing parameter```
 
 **Example**
 
@@ -226,9 +213,7 @@ Get the number of paramters of an element
 
 **Returns**
 
-```The type of the factory for checking the element```
-
-```The name of the existing node```
+```uint```
 
 **Example**
 
@@ -250,11 +235,7 @@ Get the number of paramters of an element
 
 **Returns**
 
-```The type of the factory for checking the element```
-
-```The name of the existing node```
-
-```The index of the parameter```
+```bytes32```
 
 **Example**
 
