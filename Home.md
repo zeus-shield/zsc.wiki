@@ -41,7 +41,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 * ZSC
   * version
-     * [ControlApis](# ControlApis)
+     * [ControlApis](####ControlApis)
      * [addFactory](#addFactory)
      * [doesElementExist](#doesElementExist)
      * [createElement](#createElement)
@@ -53,7 +53,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 ## Usage
 
-### ControlApis
+###ControlApis
 
 ```function ControlApis(bytes32 _name) public ControlBase(_name)```
 
