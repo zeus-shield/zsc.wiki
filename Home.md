@@ -46,150 +46,197 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 ## Usage
 
-### addProviderFactory
-```function addProviderFactory(address _adr) public only_owner```
+### ControlApis
 
-Add the database factory of managing the provider nodes.
+```function ControlApis(bytes32 _name) public ControlBase(_name)```
 
-### Parameters
-```address _adr : The address of the database factory```
+Constructor
 
-### Returns
-```undefined```
+**Parameters**
 
-### Example 
+```bytes32 _name：The name of the controller```
 
-```js
-var Web3 = require('web3');
-//create an instance of web3 using the HTTP provider.
-//NOTE in mist web3 is already available, so check first if it's available before instantiating
-var web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
-```
-***
-
-
-### getProviderFactory
-```function getProviderFactory() public only_owner```
-
-Get the database factory of managing the provider nodes
-
-### Parameters
-```None```
-
-### Returns
-```The address of the provider database factory```
-
-### Example 
-
-------------
-
-### createProviderNode
-```function createProviderNode(bytes32 _node) public only_delegate returns (address)```
-
-Creat a provider node
-
-### Parameters
-```bytes32 _node : The name of the added provider```
-
-### Returns
-```The address of created provider node```
-
-### Example 
-
-------------
-
-### addProvideParameter 
-```function addProvideParameter(bytes32 _node, bytes32 _parameter)public only_delegate returns (bool)```
-
-Add the value to a paramter of a provider node
-
-### Parameters
-```bytes32 _node : The name of the existing provider```
-
-```bytes32 _parameter : The name of the existing parameter```
-
-### Return
+**Returns**
 
 ```undefined```
 
-### Example
+**Example**
 
 ***
 
-### setProviderParameter
-```function setProviderParameter(bytes32 _node, bytes32 _parameter, bytes32 _value) public only_delegate returns (bool)```
+### addFactory
 
-Set the value to a paramter of a provider node
+```function addFactory(uint _type, address _adr) public only_owner ```
 
-### Parameters
-```bytes32 _node : The name of the existing provider```
+Add the database factory of managing the provider nodes
 
-```bytes32 _parameter : The name of the existing parameter```
 
-```bytes32 _value : The parameter value```
+**Parameters**
 
-### Returns
-```Boolean value```
+```address _adr：The address of the database factory```
 
-### Example 
+**Returns**
+
+```Undefined```
+
+**Example**
 
 ------------
 
+### doesElementExist
 
-### getProviderParameter
-```function getProviderParameter(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string)```
+```function doesElementExist(uint _factroyType, bytes32 _node) public only_delegate constant returns (bool)```
 
-Get the value to a paramter of a provider node
+Check the element wheather or not existing
 
-### Parameters
-```bytes32 _node : The name of the existing provider```
+**Parameters**
 
-```bytes32 _parameter : The name of the existing parameter```
+```uint _factroyType : The type of the factory for checking the element```
+```bytes32 _node : The name of the element to be checked```
 
+**Returns**
 
-### Returns
-```undefined```
+```The type of the factory for checking the element```
 
-### Example 
+**Example**
+
+------------
+
+### createElement 
+
+```function createElement(uint _factroyType, bytes32 _user, bytes32 _node) public only_delegate returns (address)```
+
+Creat a user element
+
+**Parameters**
+
+```uint _factroyType : The type of the factory for creating the element```
+```bytes32 _user : The name of the user```
+```bytes32 _node : The name of the element belonging to the user```
+
+**Returns**
+
+```The type of the factory for creating the element```
+```The name of the user```
+```The name of the element belonging to the user```
+
+**Example**
 
 ***
 
-### numNodeParameters
+### addElementParameter
 
-```numNodeParameters(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string)```
+```function addElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter) public only_delegate returns (bool)```
 
-Get the number of paramters of a node
+add a paramter to an element
 
-### Parameters
+**Parameters**
+
+```uint _factroyType : The type of the factory for adding the element```
+
+```bytes32 _node : The name of the existing parameter```
+
+```bytes32 _parameter : The name of the added parameter```
+
+**Returns**
+
+```The type of the factory for adding the element```
+```The name of the existing parameter```
+```The name of the added parameter```
+
+**Example**
+
+------------
+
+### setElementParameter
+
+```function setElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter, string _value) public only_delegate returns (bool)```
+
+Set the value to a paramter of an element 
+
+**Parameters**
+
+```uint _factroyType : The type of the factory for setting the element```
+```bytes32 _node : The name of the element```
+```bytes32 _parameter : The name of the existing parameter```
+```string _value : The parameter value```
+
+**Returns**
+
+```The type of the factory for setting the element```
+```The name of the element```
+```The name of the existing parameter```
+
+**Example**
+
+***
+
+### getElementParameter
+
+```function getElementParameter(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string) ```
+
+Get the value to a paramter of a node
+
+**Parameters**
+
+```bytes32 _node : The name of the element```
+
+```bytes32 _parameter : The name of the existing parameter```
+
+**Returns**
+
+```The name of the element```
+```The name of the existing parameter```
+
+**Example**
+
+--------------
+
+### numElementParameters
+
+```function numElementParameters(uint _factroyType, bytes32 _node) public only_delegate constant returns (uint)```
+
+Get the number of paramters of an element
+
+**Parameters**
+
+```uint _factroyType : The type of the factory for checking the element```
 ```bytes32 _node : The name of the existing node```
 
-```bytes32 _parameter : The name of the existing parameter```
+**Returns**
 
-### Returns
-```undefined```
+```The type of the factory for checking the element```
+```The name of the existing node```
 
-### Example 
+**Example**
 
+***
 
-### getProviderParameterNameByIndex
+### getElementParameterNameByIndex
 
-```getProviderParameterNameByIndex(bytes32 _node, uint _index) public only_delegate constant returns (bytes32)```
+```function getElementParameterNameByIndex(uint _factroyType, bytes32 _node, uint _index) public only_delegate constant returns (bytes32) ```
 
-### Parameters
+Get the number of paramters of an element
+
+**Parameters**
+
+```uint _factroyType : The type of the factory for checking the element```
 ```bytes32 _node : The name of the existing node```
+```uint _index : The index of the parameter```
 
-### Returns
-```undefined```
+**Returns**
 
-### Example 
+```The type of the factory for checking the element```
+```The name of the existing node```
+```The index of the parameter```
+
+**Example**
 
 ```js
 var num = numNodeParameters("test");
         if (num > 0) {
             var para = getNodeParameterNameByIndex("test", 0);
         }
+    */
 ```
-***
-
-### To be continued ...
 ***
