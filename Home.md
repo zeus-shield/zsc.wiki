@@ -92,6 +92,7 @@ Check the element wheather or not existing
 **Parameters**
 
 ```uint _factroyType : The type of the factory for checking the element```
+
 ```bytes32 _node : The name of the element to be checked```
 
 **Returns**
@@ -111,13 +112,17 @@ Creat a user element
 **Parameters**
 
 ```uint _factroyType : The type of the factory for creating the element```
+
 ```bytes32 _user : The name of the user```
+
 ```bytes32 _node : The name of the element belonging to the user```
 
 **Returns**
 
 ```The type of the factory for creating the element```
+
 ```The name of the user```
+
 ```The name of the element belonging to the user```
 
 **Example**
@@ -141,7 +146,9 @@ add a paramter to an element
 **Returns**
 
 ```The type of the factory for adding the element```
+
 ```The name of the existing parameter```
+
 ```The name of the added parameter```
 
 **Example**
@@ -157,14 +164,19 @@ Set the value to a paramter of an element
 **Parameters**
 
 ```uint _factroyType : The type of the factory for setting the element```
+
 ```bytes32 _node : The name of the element```
+
 ```bytes32 _parameter : The name of the existing parameter```
+
 ```string _value : The parameter value```
 
 **Returns**
 
 ```The type of the factory for setting the element```
+
 ```The name of the element```
+
 ```The name of the existing parameter```
 
 **Example**
@@ -186,6 +198,7 @@ Get the value to a paramter of a node
 **Returns**
 
 ```The name of the element```
+
 ```The name of the existing parameter```
 
 **Example**
@@ -201,11 +214,13 @@ Get the number of paramters of an element
 **Parameters**
 
 ```uint _factroyType : The type of the factory for checking the element```
+
 ```bytes32 _node : The name of the existing node```
 
 **Returns**
 
 ```The type of the factory for checking the element```
+
 ```The name of the existing node```
 
 **Example**
@@ -221,13 +236,17 @@ Get the number of paramters of an element
 **Parameters**
 
 ```uint _factroyType : The type of the factory for checking the element```
+
 ```bytes32 _node : The name of the existing node```
+
 ```uint _index : The index of the parameter```
 
 **Returns**
 
 ```The type of the factory for checking the element```
+
 ```The name of the existing node```
+
 ```The index of the parameter```
 
 **Example**
