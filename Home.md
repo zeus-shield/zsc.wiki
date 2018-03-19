@@ -21,7 +21,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [Regional restrictions](https://github.com/zeus-shield/zsc/wiki/Regional-restrictions)
 * [Solution](https://github.com/zeus-shield/zsc/wiki/Solution)
    * [Project idea](https://github.com/zeus-shield/zsc/wiki/Solution)
-   * [P2P insurance market]()
+   * [P2P insurance market](https://github.com/zeus-shield/zsc/wiki/P2P-insurance-market)
    * [System Architecture](https://github.com/zeus-shield/zsc/wiki/System-Architecture)
 * [Why Ethereum](https://github.com/zeus-shield/zsc/wiki/Why-Ethereum)
    * [Smart contracts](https://github.com/zeus-shield/zsc/wiki/Smart-Contract)
