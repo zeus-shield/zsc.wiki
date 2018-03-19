@@ -49,7 +49,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [setElementParameter](#setElementParameter)
      * [getElementParameter](#getElementParameter)
      * [numElementParameters](#numElementParameters)
-     * [getElementParameterNameByIndex](#### getElementParameterNameByIndex)
+     * [getElementParameterNameByIndex](####getElementParameterNameByIndex)
 
 ## Usage
 
