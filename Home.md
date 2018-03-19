@@ -41,8 +41,15 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 * ZSC
   * version
-     * api
-     * node
+     * [ControlApis](#ControlApis)
+     * [addFactory](#addFactory)
+     * [doesElementExist](#doesElementExist)
+     * [createElement](#createElement)
+     * [addElementParameter](#addElementParameter)
+     * [setElementParameter](#setElementParameter)
+     * [getElementParameter](#getElementParameter)
+     * [numElementParameters](#numElementParameters)
+     * [getElementParameterNameByIndex](#getElementParameterNameByIndex)
 
 ## Usage
 
