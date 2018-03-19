@@ -1,0 +1,8 @@
+As the plan moves forward, we will establish a P2P insurance platform that combines both blockchain and AI technologies. In the future, this platform will serve the insurer and the insured simultaneously. It will take
+the system’s original ZSC as a medium to establish a diversified and highly individualized insurance ecosystem.
+
+The ZSC system can be defined as a decentralized insurance agency platform. We can provide insurers with new insurance concepts and insurance solutions on the chain. We can optimize the modes of execution of traditional insurers, reduce their operating costs, prevent losses from fraud and increase user bases.
+
+Meanwhile, we will also serve policyholders, satisfying their needs for risk transfer and providing individualized insurance package solutions. Policyholders will be able to choose any insurance product on the platform through the system terminal. Moreover, the AI-based platform will also be able to offer new insurance concepts to insurance suppliers.
+
+As a platform, we witness the contract process between the insurer and the insured and levy necessary handling charges and commissions. As the method of payment, ZSC will be partially used to construct the bottommost insurance and reinsurance capital pools, and provide the services to traditional insurers making more in-service fees, thus generating a beneficial cycle. Either AppStore or Taobao can be referred to regarding the main operating model for the platform.
