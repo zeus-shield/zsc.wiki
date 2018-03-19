@@ -10,6 +10,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [ZSC system](https://github.com/zeus-shield/zsc/tree/master/Database)
    * [ZSC token](https://github.com/zeus-shield/zsc/tree/master/Token)
    * [Milestone Log](https://github.com/zeus-shield/zsc/wiki/Development)
+   * [zsc api reference](#zscapireference)
 --------------
 * [Aims](https://github.com/zeus-shield/zsc/wiki/Aim)
 * [Why is insurance market](https://github.com/zeus-shield/zsc/wiki/Why-is-insurance-markets)
@@ -36,32 +37,19 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [Development](https://github.com/zeus-shield/zsc/wiki/Development-Route)
 * [Team](https://github.com/zeus-shield/zsc/wiki/Team)
 
-
-## ZSC API Reference
+## zsc.api.reference
 
 * [zsc](#zsc)
-  * [version](#web3versionapi)
   * [api](#zscapi)
-     * [addFactory](#zscapiaddFactory)
+     * [addfactory](#zscapiaddfactory)
 
 ### Usage
 
-#### zsc
-TBD
-
-##### Example
-
-```js
-```
-
-***
-#### zsc.api.addFactory
+#### zsc.api.addfactory
 
 ```js
 function addFactory(uint _type, address _adr) public only_owner 
 ```
-
-Add the database factory of managing the provider nodes
 
 ##### Parameters
 
@@ -77,195 +65,8 @@ Undefined
 
 ##### Example
 
-
-# ZSC API Reference
-
-* [ZSC](#ZSC)
-  * [APIs](#ZSCAPIs)
-     * [addFactory](#ZSCAPIsAaddFactory)
-     * [doesElementExist](#doesElementExist)
-     * [createElement](#createElement)
-     * [addElementParameter](#addElementParameter)
-     * [setElementParameter](#setElementParameter)
-     * [getElementParameter](#getElementParameter)
-     * [numElementParameters](#numElementParameters)
-     * [getElementParameterNameByIndex](#getElementParameterNameByIndex)
-
-## Usage
-
-### ZSC.APIs.addFactory
-
-```function addFactory(uint _type, address _adr) public only_owner ```
-
-Add the database factory of managing the provider nodes
-
-
-#### Parameters
-
-```address _adr：The address of the database factory```
-
-#### Returns
-
-```Undefined```
-
-#### Example
-
-------------
-
-### ZSC.APIs.doesElementExist
-
-```function doesElementExist(uint _factroyType, bytes32 _node) public only_delegate constant returns (bool)```
-
-Check the element wheather or not existing
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for checking the element```
-
-```bytes32 _node : The name of the element to be checked```
-
-**Returns**
-
-```bool ```
-
-**Example**
-
-------------
-
-### createElement 
-
-```function createElement(uint _factroyType, bytes32 _user, bytes32 _node) public only_delegate returns (address)```
-
-Creat a user element
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for creating the element```
-
-```bytes32 _user : The name of the user```
-
-```bytes32 _node : The name of the element belonging to the user```
-
-**Returns**
-
-```address```
-
-**Example**
-
-***
-
-### addElementParameter
-
-```function addElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter) public only_delegate returns (bool)```
-
-add a paramter to an element
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for adding the element```
-
-```bytes32 _node : The name of the existing parameter```
-
-```bytes32 _parameter : The name of the added parameter```
-
-**Returns**
-
-```bool```
-
-**Example**
-
-------------
-
-### setElementParameter
-
-```function setElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter, string _value) public only_delegate returns (bool)```
-
-Set the value to a paramter of an element 
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for setting the element```
-
-```bytes32 _node : The name of the element```
-
-```bytes32 _parameter : The name of the existing parameter```
-
-```string _value : The parameter value```
-
-**Returns**
-
-```bool```
-
-**Example**
-
-***
-
-### getElementParameter
-
-```function getElementParameter(bytes32 _node, bytes32 _parameter) public only_delegate constant returns (string) ```
-
-Get the value to a paramter of a node
-
-**Parameters**
-
-```bytes32 _node : The name of the element```
-
-```bytes32 _parameter : The name of the existing parameter```
-
-**Returns**
-
-```string```
-
-
-**Example**
-
---------------
-
-### numElementParameters
-
-```function numElementParameters(uint _factroyType, bytes32 _node) public only_delegate constant returns (uint)```
-
-Get the number of paramters of an element
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for checking the element```
-
-```bytes32 _node : The name of the existing node```
-
-**Returns**
-
-```uint```
-
-**Example**
-
-***
-
-### getElementParameterNameByIndex
-
-```function getElementParameterNameByIndex(uint _factroyType, bytes32 _node, uint _index) public only_delegate constant returns (bytes32) ```
-
-Get the number of paramters of an element
-
-**Parameters**
-
-```uint _factroyType : The type of the factory for checking the element```
-
-```bytes32 _node : The name of the existing node```
-
-```uint _index : The index of the parameter```
-
-**Returns**
-
-```bytes32```
-
-**Example**
-
 ```js
-var num = numNodeParameters("test");
-        if (num > 0) {
-            var para = getNodeParameterNameByIndex("test", 0);
-        }
-    */
+TBD
 ```
+
 ***
