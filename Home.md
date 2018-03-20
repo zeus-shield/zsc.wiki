@@ -21,6 +21,15 @@ We use blockchain to apply the trust management into the insurance servcies, and
   * [api](#zscapi)
      * [addFactory](#zscapiaddfactory)
      * [doesElementExist](#zscapidoeselementexist)
+     * [createElement](#zscapidoeselementexist)
+     * [addElementParameter](#zscapiaddelementparameter)
+     * [setElementParameter](#zscapisetelementparameter)
+     * [getElementParameter](#zscapigetelementparameter)
+     * [getElementAddress](#zscapigetelementaddress)
+     * [getElementEthBalance](#zscapigetelementethbalance)
+     * [numElementParameters](#zscapinumelementparameters)
+     * [getElementParameterNameByIndex](#zscapigetelementparameternamebyindex)
+     * [elementwithDrawEth](#zscapielementwithdraweth)
 
 ### Usage
 
@@ -111,6 +120,34 @@ _factroyType: The type of the factory for checking the element
 _node: The name of the existing element
 
 _parameter: The name of the added parameter
+
+##### Returns
+
+boolean
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.setelementparameter
+
+```js
+function setElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter, string _value) public only_delegate returns (bool)
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for setting the element
+
+_node: The name of the element
+
+_parameter: The name of the existing parameter
+
+_value: The parameter value
 
 ##### Returns
 
