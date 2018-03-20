@@ -41,9 +41,12 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 * [zsc](#zsc)
   * [api](#zscapi)
-     * [addfactory](#zscapiaddfactory)
+     * [addFactory](#zscapiaddfactory)
+     * [doesElementExist](#zscapidoeselementexist)
 
 ### Usage
+
+***
 
 #### zsc.api.addfactory
 
@@ -53,15 +56,11 @@ function addFactory(uint _type, address _adr) public only_owner
 
 ##### Parameters
 
-```js
 address _adr：The address of the database factory
-```
 
 ##### Returns
 
-```js
 Undefined
-```
 
 ##### Example
 
@@ -70,3 +69,77 @@ TBD
 ```
 
 ***
+
+#### zsc.api.doeselementexist
+
+```js
+function doesElementExist(uint _factroyType, bytes32 _node) public only_delegate constant returns (bool)
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for checking the element
+
+_node: The name of the element to be checked
+
+##### Returns
+
+boolean
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.createelement
+
+```js
+function createElement(uint _factroyType, bytes32 _user, bytes32 _node) public only_delegate returns (address)
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for checking the element
+
+_user: The name of the user
+
+_node: The name of the element belonging to the user
+
+##### Returns
+
+address
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.addelementparameter
+
+```js
+function addElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter) public only_delegate returns (bool)
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for checking the element
+
+_node: The name of the existing element
+
+_parameter: The name of the added parameter
+
+##### Returns
+
+boolean
+
+##### Example
+
+```js
+TBD
+```
