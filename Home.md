@@ -29,7 +29,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [getElementEthBalance](#zscapigetelementethbalance)
      * [numElementParameters](#zscapinumelementparameters)
      * [getElementParameterNameByIndex](#zscapigetelementparameternamebyindex)
-     * [elementwithDrawEth](#zscapielementwithdraweth)
+     * [elementWithdrawEth](#zscapielementwithdraweth)
 
 ### Usage
 
@@ -308,7 +308,7 @@ TBD
 Withdraw the eth from an element
 
 ```js
-function elementwithDrawEth(uint _factroyType, bytes32 _node, address _dest, uint256 _value) public only_registered(_node) returns (bool)
+function elementWithdrawEth(uint _factroyType, bytes32 _node, address _dest, uint256 _value) public only_registered(_node) returns (bool)
 ```
 
 ##### Parameters
