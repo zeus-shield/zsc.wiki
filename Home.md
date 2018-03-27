@@ -32,6 +32,9 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [elementTransferEth](#zscapielementtransfereth)
      * [numBindedElements](#zscapinumbindedelements)
      * [getBindedElementNameByIndex](#zscapigetbindedelementnamebyindex)
+  * [log](#zsclog)
+     * [setLogRecorder](#zsclogsetlogrecorder)
+     * [registerListener](#zsclogregisterlistener)
 
 ### Usage
 
@@ -390,3 +393,55 @@ bytes32
 ```js
 TBD
 ```
+
+***
+
+#### zsc.log.setLogrecorder
+
+An object sets a log recorder
+
+```js
+function setLogRecorder(address _adr) public only_delegate 
+```
+
+##### Parameters
+
+_adr: The address of the log recorder
+
+##### Returns
+
+Undefined
+
+##### Example
+
+```js
+TBD
+```
+
+
+***
+
+#### zsc.log.registerlistener
+
+A log-recorder register a listener object
+
+```js
+function registerListener(address _adr, bytes32 _name)
+```
+
+##### Parameters
+
+_adr: The address of the listener object
+
+_name: The name of the listener object
+
+##### Returns
+
+Undefined
+
+##### Example
+
+```js
+TBD
+```
+
