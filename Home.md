@@ -29,7 +29,9 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [getElementEthBalance](#zscapigetelementethbalance)
      * [numElementParameters](#zscapinumelementparameters)
      * [getElementParameterNameByIndex](#zscapigetelementparameternamebyindex)
-     * [elementWithdrawEth](#zscapielementwithdraweth)
+     * [elementTransferEth](#zscapielementtransfereth)
+     * [numBindedElements](#zscapinumbindedelements)
+     * [getBindedElementNameByIndex](#zscapigetbindedelementnamebyindex)
 
 ### Usage
 
@@ -303,12 +305,12 @@ TBD
 
 ***
 
-#### zsc.api.elementwithdraweth
+#### zsc.api.elementtransfereth
 
-Withdraw the eth from an element
+Transfer ETH from a user element to the destination address
 
 ```js
-function elementWithdrawEth(uint _factroyType, bytes32 _node, address _dest, uint256 _value) public only_registered(_node) returns (bool)
+function elementTransferEth(uint _factroyType, bytes32 _node, address _dest, uint256 _amount) public only_registered(_node) returns (bool)
 ```
 
 ##### Parameters
@@ -319,7 +321,7 @@ _node: The name of the element
 
 _dest: The destination address
 
-_value: The amount of eth to be transferred
+_amount: The amount of eth to be transferred
 
 ##### Returns
 
@@ -331,3 +333,60 @@ boolean
 TBD
 ```
 
+***
+
+#### zsc.api.numbindedelements
+
+Get the number of templates created by a particular element
+
+```js
+function numBindedElements(uint _factroyType, bytes32 _node, uint _elementType) public only_registered(_node) constant returns (uint) 
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for checking the element
+
+_node: The name of the existing element
+
+_elementType: The type of the element
+
+##### Returns
+
+uint
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.getbindedelementnamebyindex
+
+Get the name of a template of a particular element
+
+```js
+function getBindedElementNameByIndex(uint _factroyType, bytes32 _node, uint _elementType, uint _index) public only_registered(_node) constant returns (bytes32)
+```
+
+##### Parameters
+
+_factroyType: The type of the factory for checking the element
+
+_node: The name of the existing element
+
+_elementType: The type of the element
+
+_index: The index of the template
+
+##### Returns
+
+bytes32
+
+##### Example
+
+```js
+TBD
+```
