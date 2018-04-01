@@ -20,8 +20,13 @@ We use blockchain to apply the trust management into the insurance servcies, and
 * [zsc](#zsc)
   * [api](#zscapi)
      * [addFactory](#zscapiaddfactory)
+     * [setDatabase](#zscapisetdatabase)
      * [doesElementExist](#zscapidoeselementexist)
-     * [createElement](#zscapidoeselementexist)
+     * [createElement](#zscapicreateelement)
+     * [getElementNameByAddress](#zscapigetelementnamebyaddress)
+     * [getElementType](#zscapigetelementtype)
+     * [numElements](#zscapinumelements)
+     * [getElementNameByIndex](#zscapigetelementnamebyindex)
      * [addElementParameter](#zscapiaddelementparameter)
      * [setElementParameter](#zscapisetelementparameter)
      * [getElementParameter](#zscapigetelementparameter)
@@ -32,6 +37,8 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [elementTransferEth](#zscapielementtransfereth)
      * [numBindedElements](#zscapinumbindedelements)
      * [getBindedElementNameByIndex](#zscapigetbindedelementnamebyindex)
+     * [announceInsurance](#zscapiannounceinsurance)
+     * [buyInsuranceWithEth](#zscapibuyinsurancewitheth)
   * [log](#zsclog)
      * [setLogRecorder](#zsclogsetlogrecorder)
      * [registerListener](#zsclogregisterlistener)
@@ -50,7 +57,33 @@ function addFactory(uint _type, address _adr) public only_owner
 
 ##### Parameters
 
-address _adr：The address of the database factory
+_type The type of the database factory
+
+_adr The address of the database factory
+
+##### Returns
+
+Undefined
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.setdatabase
+
+Set the database address
+
+```js
+function setDatabase(address _adr) public only_owner 
+```
+
+##### Parameters
+
+_adr The address of the database 
 
 ##### Returns
 
@@ -95,20 +128,118 @@ TBD
 Creat a user element
 
 ```js
-function createElement(uint _factroyType, bytes32 _user, bytes32 _node, address _userId) public only_delegate returns (address)
+function createElement(uint _factroyType, bytes32 _node, bytes32 _extraInfo, address _extraAdr) public only_registered(_node) returns (address)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
+_factroyType The type of the factory for creating the element
 
-_user: The name of the user
+_node The name of the element belonging to the user
 
-_node: The name of the element belonging to the user
+_extraInfo The extra information
+
+_extraAdr The extra address
 
 ##### Returns
 
 address
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.getelementnamebyaddress
+
+Creat a user element
+
+```js
+function getElementNameByAddress(address _adr) public only_delegate constant returns (bytes32)
+```
+
+##### Parameters
+
+_adr The address of the existing element
+
+##### Returns
+
+bytes32
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.getelementtype
+
+Get the type of an element
+
+```js
+function getElementType(bytes32 _node) public only_delegate constant returns (bytes32)
+```
+
+##### Parameters
+
+_node The name of the element belonging to the user
+
+##### Returns
+
+bytes32
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.numelements
+
+Get the number of elements of the database
+
+```js
+function numElements() public only_delegate constant returns (uint)
+```
+
+##### Parameters
+
+Undefined
+
+##### Returns
+
+uint
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.getelementnamebyindex
+
+Get the element name by the index
+
+```js
+function getElementNameByIndex(uint _index) public only_delegate constant returns (bytes32)
+```
+
+##### Parameters
+
+_index The index of the element in the database
+
+##### Returns
+
+bytes32
 
 ##### Example
 
@@ -123,16 +254,14 @@ TBD
 Add a paramter to an element
 
 ```js
-function addElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter) public only_registered returns (bool)
+function addElementParameter(bytes32 _node, bytes32 _parameter) public only_registered returns (bool)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
+_node The name of the existing element
 
-_node: The name of the existing element
-
-_parameter: The name of the added parameter
+_parameter The name of the added parameter
 
 ##### Returns
 
@@ -151,18 +280,16 @@ TBD
 Set the value to a paramter of an element 
 
 ```js
-function setElementParameter(uint _factroyType, bytes32 _node, bytes32 _parameter, string _value) public only_registered returns (bool)
+function setElementParameter(bytes32 _node, bytes32 _parameter, string _value) public only_registered returns (bool)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for setting the element
+_node The name of the element
 
-_node: The name of the element
+_parameter The name of the existing parameter
 
-_parameter: The name of the existing parameter
-
-_value: The parameter value
+_value The parameter value
 
 ##### Returns
 
@@ -178,7 +305,7 @@ TBD
 
 #### zsc.api.getelementparameter
 
-Get the value of a paramter of a node
+Get the value of a paramter of an element
 
 ```js
 function getElementParameter(bytes32 _node, bytes32 _parameter) public only_registered(_node) constant returns (string)
@@ -186,9 +313,9 @@ function getElementParameter(bytes32 _node, bytes32 _parameter) public only_regi
 
 ##### Parameters
 
-_node: The name of the element
+_node The name of the element
 
-_parameter: The name of the existing parameter
+_parameter The name of the existing parameter
 
 ##### Returns
 
@@ -204,17 +331,15 @@ TBD
 
 #### zsc.api.getelementaddress
 
-Get the address of an element 
+Get the address of the element 
 
 ```js
-function getElementAddress(uint _factroyType, bytes32 _node) public only_registered(_node) constant returns (address)
+function getElementAddress(bytes32 _node) public only_registered(_node) constant returns (address)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
-
-_node: The name of the element
+_node The name of the element
 
 ##### Returns
 
@@ -230,17 +355,15 @@ TBD
 
 #### zsc.api.getelementethbalance
 
-Get the eth balance of an element 
+Get the eth balance of the element
 
 ```js
-function getElementEthBalance(uint _factroyType, bytes32 _node) public only_registered(_node) constant returns (uint256)
+function getElementEthBalance(bytes32 _node) public only_registered(_node) constant returns (uint256)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
-
-_node: The name of the element
+_node The name of the element
 
 ##### Returns
 
@@ -256,17 +379,15 @@ TBD
 
 #### zsc.api.numelementparameters
 
-Get the number of parameters of an element
+Get the number of paramters of an element
 
 ```js
-function numElementParameters(uint _factroyType, bytes32 _node) public only_registered(_node) constant returns (uint)
+function numElementParameters(bytes32 _node) public only_registered(_node) constant returns (uint)
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
-
-_node: The name of the element
+_node The name of the element
 
 ##### Returns
 
@@ -282,19 +403,17 @@ TBD
 
 #### zsc.api.getelementparameternamebyindex
 
-Get the name of a parameter of an element
+Get the number of paramters of an element
 
 ```js
-function getElementParameterNameByIndex(uint _factroyType, bytes32 _node, uint _index) public only_registered(_node) constant returns (bytes32) 
+function getElementParameterNameByIndex(bytes32 _node, uint _index) public only_registered(_node) constant returns (bytes32) 
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
+_node The name of the element
 
-_node: The name of the element
-
-_index: The index of the parameter
+_index The index of the parameter
 
 ##### Returns
 
@@ -320,11 +439,11 @@ function elementTransferEth(uint _factroyType, bytes32 _node, address _dest, uin
 
 _factroyType: The type of the factory for checking the element
 
-_node: The name of the element
+_node The name of the element
 
-_dest: The destination address
+_dest The destination address
 
-_amount: The amount of eth to be transferred
+_amount The amount of eth to be transferred
 
 ##### Returns
 
@@ -343,16 +462,14 @@ TBD
 Get the number of templates created by a particular element
 
 ```js
-function numBindedElements(uint _factroyType, bytes32 _node, uint _elementType) public only_registered(_node) constant returns (uint) 
+function numBindedElements(bytes32 _node, uint _elementType) public only_registered(_node) constant returns (uint) 
 ```
 
 ##### Parameters
 
-_factroyType: The type of the factory for checking the element
+_node The name of the existing element
 
-_node: The name of the existing element
-
-_elementType: The type of the element
+_elementType The type of the element
 
 ##### Returns
 
@@ -371,22 +488,78 @@ TBD
 Get the name of a template of a particular element
 
 ```js
-function getBindedElementNameByIndex(uint _factroyType, bytes32 _node, uint _elementType, uint _index) public only_registered(_node) constant returns (bytes32)
+function getBindedElementNameByIndex(bytes32 _node, uint _elementType, uint _index) public only_registered(_node) constant returns (bytes32)
 ```
 
 ##### Parameters
 
 _factroyType: The type of the factory for checking the element
 
-_node: The name of the existing element
+_node The name of the existing element
 
-_elementType: The type of the element
+_elementType The type of the element
 
-_index: The index of the template
+_index The index of the template
 
 ##### Returns
 
 bytes32
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.announceinsurance
+
+Announce an insurance agreement by a provider
+
+```js
+function announceInsurance(bytes32 _agreement, bool _tag) public only_registered(_node) returns (bool)
+```
+
+##### Parameters
+
+_agreement The agreement name
+
+_tag The announcement status
+
+##### Returns
+
+boolean
+
+##### Example
+
+```js
+TBD
+```
+
+***
+
+#### zsc.api.buyinsurancewitheth
+
+Buy an insurance agreement with Eth from a provider
+
+```js
+function buyInsuranceWithEth(bytes32 _user, bytes32 _agreement, uint _amount) public only_registered(_user) returns (bool)
+```
+
+##### Parameters
+
+_agreement The agreement name
+
+_user The receiver name
+
+ _agreement The agreement name
+
+_amount The eth amount
+
+##### Returns
+
+boolean
 
 ##### Example
 
@@ -444,4 +617,3 @@ Undefined
 ```js
 TBD
 ```
-
