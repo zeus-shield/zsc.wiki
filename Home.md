@@ -42,7 +42,8 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [setLogRecorder](#zsclogsetlogrecorder)
      * [registerListener](#zsclogregisterlistener)
   * [webclient (Javascript)](#webclient)
-### Usage
+
+### zsc.api
 
 ***
 
@@ -565,6 +566,8 @@ boolean
 ```js
 TBD
 ```
+
+### zsc.log
 
 ***
 
