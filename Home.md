@@ -16,8 +16,8 @@ We use blockchain to apply the trust management into the insurance servcies, and
 
 ## zsc.api.reference
 
-* [zsc solidity implementation](#zsc)
-  * [api](#zscapi)
+* [zsc](#zsc)
+  * [api (Solidity)](#zscapi)
      * [addFactory](#zscapiaddfactory)
      * [setDatabase](#zscapisetdatabase)
      * [doesElementExist](#zscapidoeselementexist)
@@ -38,10 +38,10 @@ We use blockchain to apply the trust management into the insurance servcies, and
      * [getBindedElementNameByIndex](#zscapigetbindedelementnamebyindex)
      * [announceInsurance](#zscapiannounceinsurance)
      * [buyInsuranceWithEth](#zscapibuyinsurancewitheth)
-  * [log](#zsclog)
+  * [log (Solidity)](#zsclog)
      * [setLogRecorder](#zsclogsetlogrecorder)
      * [registerListener](#zsclogregisterlistener)
-
+  * [webclient (Javascript)](#webclient)
 ### Usage
 
 ***
