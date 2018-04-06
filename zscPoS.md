@@ -6,8 +6,18 @@ From the long time perspective, the ZSC system is expected to bridge the cap bet
 
 With reference to the descriptions in the [ZSC white-paper](https://github.com/zeus-shield/zsc/wiki/white-paper-en), the ZSC PoS can be considered as a new functionality. In the following, the addressed technical specifications are the draft version along with the ongoing development of the ZSC system.
 
-## ZSC PoS Participants
+## Participants
 
 The ZSC system is designed to support three different categories of users. They are the insurance provider, insurance receiver and ZSC staker. Any ZSC user needs to self enable as one of these three categories of users. The definitions of the insurance provider/receiver have been described in the [ZSC white-paper](https://github.com/zeus-shield/zsc/wiki/white-paper-en). While, only the third category of users, i.e., ZSC staker so far could participate in the ZSC PoS.
 
 The ZSC staker is referred to as a particular user who register a user account and also enable this user account in the ZSC system as the category of "staker". The enabled user account is used to receive the ZSC rewards by participating in the ZSC PoS. Further, when doing the "self enable" operation, the particular user needs to bind one ZSC wallet (equivalent to the EHT wallet) to the user account. The ZSC amount in this ZSC wallet is used as a reference for conducting the calculation on the amount of ZSCs rewarded to the particular user.
+
+## Mechanism
+
+TBD
+
+
+## Rules
+
+TBD
+
