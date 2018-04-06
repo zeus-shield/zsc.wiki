@@ -4,7 +4,7 @@
 
 From the long time perspective, the ZSC system is expected to bridge the cap between the blockchain technology and the insurance industry. To sustainable development on the eco-economic system within the zsc community, it is necessary to improve the foundation value of ZSC token. Therefore, the ZSC Dev Team decided to add the Proof of Stake (PoS) to the ZSC system, the so-called ZSC PoS. 
 
-The ZSC PoS is the new functionality of the ZSC system with reference to the original ZSC white-paper. In the following, the addressed technical specifications are the draft version along with the ongoing development of the ZSC system.
+With reference to the original ZSC white-paper, the ZSC PoS can be considered as a new functionality. In the following, the addressed technical specifications are the draft version along with the ongoing development of the ZSC system.
 
 ## ZSC PoS Participants
 
