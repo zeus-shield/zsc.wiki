@@ -11,8 +11,7 @@ We use blockchain to apply the trust management into the insurance servcies, and
    * [API reference](#zscapireference)
    * [ZSC system](https://github.com/zeus-shield/zsc/tree/master/Database)
    * [ZSC token](https://github.com/zeus-shield/zsc/tree/master/Token)
-* New Functionalities 
-   * [ZSC PoS (Proof of Stake)](https://github.com/zeus-shield/zsc/tree/master/Database/pos_base.sol)
+* [ZSC PoS (Proof of Stake), Daft](https://github.com/zeus-shield/zsc/wiki/zscPoS)
 
 ***
 
