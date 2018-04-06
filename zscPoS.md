@@ -1,4 +1,4 @@
-# Proof of Stake (PoS) for ZSC system
+# Proof of Stake (PoS) for ZSC system (Draft)
 
 ## Motivation
 
