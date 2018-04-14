@@ -1,5 +1,5 @@
 # Proof of Stake (PoS) for ZSC system (Draft)
-### Author: Eric Yao
+#### Author: Eric Yao
 
 ## Motivation
 
@@ -18,7 +18,7 @@ The definitions of the insurance provider/receiver have been described in the [Z
 * Used by the ZSC system to calculate the ZSC Stake Point (SP) of the associated ZSC staker.
 * Used by the ZSC staker to receive the PoS reward from the ZSC system.
 
-## Mechanism
+## Stake Point
 
 TBD
 
