@@ -1,4 +1,5 @@
 # Proof of Stake (PoS) for ZSC system (Draft)
+### Author: Eric Yao
 
 ## Motivation
 
