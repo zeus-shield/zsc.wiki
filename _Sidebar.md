@@ -2,6 +2,7 @@
 
 * [ZSC official website](https://zsc.io/English.html)
 * [ZSC white paper](https://zsc.io/files/ZSC_Whitepaper_en.pdf)
+* [宙斯盾维基百科 ZSC wiki in English]（）
 
 ## Related Channel 
 
