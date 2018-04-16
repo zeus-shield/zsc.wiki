@@ -1,6 +1,6 @@
 # ZSC白皮书（中文）
 
-* 目标(https://github.com/zeus-shield/zsc/wiki/%E7%9B%AE%E6%A0%87)
+* 目标 (https://github.com/zeus-shield/zsc/wiki/%E7%9B%AE%E6%A0%87)
 * 为什么是保险市场()
 * 行业痛点()
    * 多层代理()
