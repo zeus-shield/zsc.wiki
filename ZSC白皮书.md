@@ -7,7 +7,7 @@
    * [恶意欺诈](https://github.com/zeus-shield/zsc/wiki/%E6%81%B6%E6%84%8F%E6%AC%BA%E8%AF%88)
    * [保险产品严重缺乏多样性](https://github.com/zeus-shield/zsc/wiki/%E4%BF%9D%E9%99%A9%E4%BA%A7%E5%93%81%E7%BC%BA%E4%B9%8F%E5%A4%9A%E6%A0%B7%E6%80%A7)
    * [道德危害](https://github.com/zeus-shield/zsc/wiki/%E9%81%93%E5%BE%B7%E9%A3%8E%E9%99%A9)
-   * [地域限制]()
+   * [地域限制](https://github.com/zeus-shield/zsc/wiki/%E5%9C%B0%E5%9F%9F%E9%99%90%E5%88%B6)
 * [解决方案]()
    * [项目的想法]()
    * [P2P保险市场]()
