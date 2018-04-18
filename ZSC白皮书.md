@@ -15,7 +15,7 @@
 * [为什么是以太坊]()
    * [智能合约](https://github.com/zeus-shield/zsc/wiki/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6)
    * [叔块](https://github.com/zeus-shield/zsc/wiki/%E5%8F%94%E5%9D%97)
-   * [权益证明]()
+   * [权益证明](https://github.com/zeus-shield/zsc/wiki/%E6%9D%83%E7%9B%8A%E8%AF%81%E6%98%8E)
 * [ZSC系统]()
    * [宙斯盾代币]()
    * [数据库管理子系统]()
